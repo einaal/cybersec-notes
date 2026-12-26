@@ -34,6 +34,9 @@ standartmäßig foreground aber mit ctrl + z -> backgorunding
 crontab -e -> zum bearbeiten dieser
 
 ----Windows Fundamentals----
+permissions to files and folders:
+<img width="900" height="465" alt="grafik" src="https://github.com/user-attachments/assets/a00b7327-2fe1-469f-b503-26e0be08a8cc" />
+
 
 
 
